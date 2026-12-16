@@ -1,6 +1,6 @@
 # Metro Blocks
 
-A top-down, free-roam city game for your phone or computer, inspired by the classic GTA 1 and 2. Pick a career, run your own business, buy land and build on it, and play mini-games around the city.
+A top-down, free-roam city game for your phone or computer. Pick a career, run your own business, buy land and build on it, and play mini-games around the city.
 
 **Play it:** https://parpirates.github.io/Metro-Blocks/
 
