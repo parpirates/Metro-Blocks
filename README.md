@@ -15,3 +15,12 @@ Enter your name or company name, then pick a career:
 
 - A 36 x 36 block city with a corner map and a full-screen map.
 - Tap the map,
+
+## Play online
+
+Open **Play Online with friends** on the title screen (or go to `online.html`).
+
+- **Host a room** to get a 4-letter code, then share it. Friends tap **Join a room** and type it. Up to 8 players share one city.
+- Work odd jobs (courier, taxi, scrap, street races), fight for cash drops, steal the armored cargo and hold Plaza Hill.
+- PvP: **X** attack, **C** switch weapon, **R** medkit, **Q** phone, **Enter** chat, **Tab** scoreboard. Buy weapons, armor and car mods at the armory and custom shop, and keep cash safe at the bank.
+- The host has to stay in the game while others play.
